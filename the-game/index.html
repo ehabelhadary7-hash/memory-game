@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>Momry Game</title>
+</head>
+<body>
+        <!-- timer -->
+    <div class="timer-contanier">
+        <span id="timer">03.00</span>
+    </div>
+    <!-- popup lose -->
+    <div id="popup-lose" class="popup-overlay hidden">
+        <div class="popup-content">
+        <h2>Time expires!</h2>
+        <p>You lost. Would you like to try again?</p>
+        <button id="restart-lose">Play again</button>
+        </div>
+    </div>
+    <!-- popup win -->
+    <div id="popup-win" class="popup-overlay hidden">
+        <div class="popup-content">
+            <h2>Congratulations!</h2>
+            <p>You won! Would you like to play again?</p>
+            <button id="restart-win">Play again</button>
+        </div>
+    </div>
+    <!-- Celebration mode -->
+    <div id="celebration-mode" class="Celebration-overlay hidden">
+        <div class="confetti"></div>
+        <div class="confetti"></div>
+        <div class="confetti"></div>
+        <div class="confetti"></div>
+        <div class="confetti"></div>
+        <div class="confetti"></div>
+    </div>
+    <div class="control-buttons">
+        <span>Start Game</span>
+    </div>
+    <div class="info-containar">
+        <div class="name">
+            Hello: <span></span>
+        </div>
+        <div class="tries">
+            Worng Tries: <span>0</span>
+        </div>
+    </div>
+
+    <div class="momry-game-blocks">
+        <div class="game-block" data-techonology="Avocato"> 
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/a-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="Avocato">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/a-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="banana">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/Asset 1-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="banana">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/Asset 1-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="apple">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/Asset 2-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="apple">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/Asset 2-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="watermelon">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/bb-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="watermelon">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/bb-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="grapes">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/ff-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="grapes">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/ff-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="orange">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/oo-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="orange">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/oo-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="capucci">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/ss-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="capucci">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/ss-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="tomatome">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/t-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="tomatome">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/t-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="strawberry">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/vv-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="strawberry">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/vv-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="kiwi">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/ww-100.jpg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-techonology="kiwi">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="../image/ww-100.jpg" alt="">
+            </div>
+        </div>
+    </div>
+    <audio id="success" src="../audio/success.mp3" preload="auto"></audio>
+    <audio id="error" src="../audio/error-mistake-sound-effect-incorrect-answer-437420.mp3" preload="auto"></audio>
+    <script src="main.js"></script>
+</body>
+</html>
